@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261209-081958-qssf",
+      "title": "Poteriaz Cross",
+      "commanders": [
+        "Poteriaz Cross"
+      ],
+      "guild": {
+        "id": "567D4883-1244-43CC-99CE-6BFA27F172CA",
+        "name": "Bellicose Banana Club",
+        "tag": "Bana"
+      },
+      "dateStart": "2026-12-09T13:19:58.000Z",
+      "dateEnd": "2026-12-09T14:11:39.955Z",
+      "dateLabel": "12/9/2026, 8:19:58 AM - 12/9/2026, 9:11:39 AM",
+      "url": "https://thecookbook1212.github.io/bana-axibridge/?report=20261209-081958-qssf",
+      "publishedBy": "thecookbook1212",
+      "summary": {
+        "borderlandsPct": 0.038461538461538464,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 25,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 34,
+        "avgEnemySize": 32
+      }
+    },
+    {
       "id": "20261207-074951-5xnd",
       "title": "Poteriaz Cross, Poteriaz Kross",
       "commanders": [
